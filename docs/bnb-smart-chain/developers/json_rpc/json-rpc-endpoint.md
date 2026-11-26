@@ -38,6 +38,8 @@ You could find more endpoints from **[here](https://chainlist.org/chain/56)**.
 
 ### RPC Providers
 
+To compare BSC RPC plans and request limits, see the [Chain.Love BSC API directory](https://bsc.chain.love/toolbox/apis). Verify method support and archive access in the provider's BSC documentation before selecting an endpoint.
+
 * **Moralis:** <https://moralis.io/nodes/?utm_source=bnb-docs&utm_medium=partner-docs>
 
 * **NodeReal:** <https://docs.nodereal.io/nodereal/meganode/introduction>
